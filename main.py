@@ -1,5 +1,5 @@
 from menu import show_menu
-from storage import add_item, get_items, update_item, delete_item, search_item  # search_item added
+from storage import add_item, get_items, update_item, delete_item, search_item
 
 while True:
     show_menu()
