@@ -5,3 +5,4 @@ def show_menu():
     print("3. Update Item")
     print("4. Delete Item")
     print("5. Exit")
+    print("6. Search Item by Name")  # Phase-2 feature
